@@ -17,6 +17,9 @@ The portfolio covers both sides of the AI + security equation: using AI to defen
 * **AI in Cyber Security** — SOC automation, UEBA, phishing ML, fraud detection, threat hunting
 * **GenAI & LLM Security** — Prompt injection, RAG security, jailbreak defense
 * **AI for Fraud Detection** — Payment fraud, ATO, mobile money abuse
+* **AI for Phishing Detection** — Email, BEC, smishing, AI-generated lures
+* **AI for Threat Intelligence** — IOC extraction, OSINT, MISP/STIX automation
+* **Copilot Security** — M365, GitHub, Copilot for Security governance
 * AI Security Governance Framework
 * AI Acceptable Use Policy Template
 * AI for SOC — Detection & Automation
