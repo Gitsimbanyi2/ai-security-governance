@@ -15,7 +15,10 @@ The portfolio covers both sides of the AI + security equation: using AI to defen
 ## Areas Covered
 
 * **AI in Cyber Security** — SOC automation, UEBA, phishing ML, fraud detection, threat hunting
+* **GenAI & LLM Security** — Prompt injection, RAG security, jailbreak defense
+* **AI for Fraud Detection** — Payment fraud, ATO, mobile money abuse
 * AI Security Governance Framework
+* AI Acceptable Use Policy Template
 * AI for SOC — Detection & Automation
 * AI Risk Assessment & Use-Case Classification
 * Prompt Injection & OWASP LLM Top 10 Threats
