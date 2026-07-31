@@ -19,6 +19,8 @@ The portfolio covers both sides of the AI + security equation: using AI to defen
 * **AI for Fraud Detection** — Payment fraud, ATO, mobile money abuse
 * **AI for Phishing Detection** — Email, BEC, smishing, AI-generated lures
 * **AI for Threat Intelligence** — IOC extraction, OSINT, MISP/STIX automation
+* **AI for Malware Analysis** — Sample triage, family classification, SOC integration
+* **AI for Vulnerability Prioritization** — EPSS, KEV, asset context, exploit prediction
 * **Copilot Security** — M365, GitHub, Copilot for Security governance
 * AI Security Governance Framework
 * AI Acceptable Use Policy Template
