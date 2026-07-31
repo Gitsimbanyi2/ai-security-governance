@@ -4,21 +4,22 @@ AI Security — Governance, Risk & Secure AI Adoption Portfolio.
 
 ======================================================================================================================================
 
-# AI Security Governance Portfolio
+# AI in Cyber Security — Governance Portfolio
 
 ## Overview
 
-This repository demonstrates enterprise AI security governance, responsible AI frameworks, AI risk assessment, model security controls, and secure AI adoption policies for financial and public-sector environments.
+This repository demonstrates **AI in cyber security** — how organizations use artificial intelligence to strengthen SOC operations, threat detection, and fraud prevention — alongside governance for **securing AI systems** (LLMs, copilots, third-party AI tools).
 
-The portfolio showcases documentation and governance models for managing cybersecurity and privacy risks associated with artificial intelligence systems.
+The portfolio covers both sides of the AI + security equation: using AI to defend the enterprise, and protecting AI from abuse, data leakage, and regulatory risk.
 
 ## Areas Covered
 
+* **AI in Cyber Security** — SOC automation, UEBA, phishing ML, fraud detection, threat hunting
 * AI Security Governance Framework
-* AI Risk Assessment & Classification
-* Secure AI Development Lifecycle
-* Prompt Injection & Adversarial AI Threats
-* AI Model Access Control & Monitoring
+* AI for SOC — Detection & Automation
+* AI Risk Assessment & Use-Case Classification
+* Prompt Injection & OWASP LLM Top 10 Threats
+* Secure AI Deployment & Acceptable Use
 * Third-Party AI Vendor Risk Assessment
 * AI Incident Response & Model Rollback
 * Regulatory Alignment (EU AI Act, NIST AI RMF)
@@ -42,7 +43,11 @@ The portfolio showcases documentation and governance models for managing cyberse
 
 ### governance
 
-AI security policy, acceptable use, and governance committee structure.
+AI in cyber security strategy, policy, and governance committee structure.
+
+### controls
+
+AI for SOC detection, secure deployment checklist, and access control.
 
 ### risk
 
@@ -52,13 +57,14 @@ AI risk assessment methodology and use-case classification matrix.
 
 OWASP LLM Top 10, prompt injection, data leakage, and model poisoning guides.
 
-### controls
-
-Secure deployment checklist, access control, and output filtering.
-
 ### incident-response
 
 AI-specific incident playbooks and model rollback procedures.
+
+## Related Repository
+
+For **AI/ML system security** (MLOps, model pipelines, adversarial ML, drift detection), see:
+[ai-ml-security-operations](https://github.com/Gitsimbanyi2/ai-ml-security-operations)
 
 ## Key Competencies
 
